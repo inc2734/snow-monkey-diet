@@ -64,27 +64,28 @@
         },
         {
             "name": "inc2734/wp-github-plugin-updater",
-            "version": "3.1.17",
+            "version": "3.1.20",
             "source": {
                 "type": "git",
                 "url": "https://github.com/inc2734/wp-github-plugin-updater.git",
-                "reference": "697604eec2ccfebf3cde87afb3836ab892f889f3"
+                "reference": "b28c36942391ef47a5909392b9c7424130ce6a99"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/inc2734/wp-github-plugin-updater/zipball/697604eec2ccfebf3cde87afb3836ab892f889f3",
-                "reference": "697604eec2ccfebf3cde87afb3836ab892f889f3",
+                "url": "https://api.github.com/repos/inc2734/wp-github-plugin-updater/zipball/b28c36942391ef47a5909392b9c7424130ce6a99",
+                "reference": "b28c36942391ef47a5909392b9c7424130ce6a99",
                 "shasum": ""
             },
             "require": {
-                "erusev/parsedown": "^1.7",
+                "erusev/parsedown": "^1.8",
                 "php": ">=7.4"
             },
             "require-dev": {
                 "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
                 "phpcompatibility/phpcompatibility-wp": "*",
-                "wp-coding-standards/wpcs": "^3.1",
-                "yoast/phpunit-polyfills": "^1.1"
+                "phpunit/phpunit": "^9.6",
+                "wp-coding-standards/wpcs": "^3.4.1",
+                "yoast/phpunit-polyfills": "^2.0"
             },
             "type": "library",
             "autoload": {
@@ -105,9 +106,9 @@
             "description": "A library for WordPress that automatic plugin updater with GitHub API.",
             "support": {
                 "issues": "https://github.com/inc2734/wp-github-plugin-updater/issues",
-                "source": "https://github.com/inc2734/wp-github-plugin-updater/tree/3.1.17"
+                "source": "https://github.com/inc2734/wp-github-plugin-updater/tree/3.1.20"
             },
-            "time": "2026-08-03T02:14:44+00:00"
+            "time": "2026-12-04T05:32:40+00:00"
         }
     ],
     "packages-dev": [
